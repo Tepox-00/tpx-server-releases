@@ -1,7 +1,5 @@
 # TPX Server
 
-*Leer en [Español](README.md).*
-
 Lightweight, self-hosted sync server for **TPX Notes** collaborative spaces (real-time WebSocket + CRDT sync backed by local SQLite storage).
 
 ## Download
