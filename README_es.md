@@ -1,7 +1,5 @@
 # TPX Server
 
-*Read this in [English](README.en.md).*
-
 Servidor dedicado y ligero para alojar tus propios espacios colaborativos de **TPX Notes** (sincronización en tiempo real por WebSocket + CRDT y almacenamiento local en SQLite).
 
 ## Descarga
